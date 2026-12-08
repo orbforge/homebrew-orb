@@ -1,6 +1,6 @@
 class Orb < Formula
-  version "1.7.1"
-  sha256 "74d1f54b2501d620cdfd223f25e83455cca441c97dda272cc1748a26c6e39161"
+  version "1.7.2"
+  sha256 "4d8e5c8a322851dbe05a912dfff41da81d40773d081063b7fd05e3dc0b0ec4a6"
 
   desc "Network performance monitor"
   homepage "https://orb.net"
